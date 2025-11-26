@@ -32,7 +32,7 @@ public class ValidadorPerfilUsuario {
         boolean accesoExclusivo = edad >= 18 && esPremium;
         boolean calificaPromocion = saldoCuenta > 1000 || edad < 25;
         boolean perfilIncompleto = saldoCuenta == 0 || !nombreUsuario.equals("invitado");
-        boolean perfilActivoTotal = !perfilIncompleto || (!accesoExclusivo || calificaPromocion);
+        boolean perfilActivoTotal = !perfilIncompleto && (!accesoExclusivo || calificaPromocion);
 
         System.out.println("\naccesoExclusivo : " + accesoExclusivo);
         System.out.println("\ncalificaPromocion: " + calificaPromocion);
